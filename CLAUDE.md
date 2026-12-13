@@ -8,6 +8,8 @@ The lifekit **health module**: local-first CLI tools + agent skills for workout,
 | `life-state/` | `life-state` (npm) | daily mood/energy/soreness/sleep capture with merge semantics — the shared state primitive other skills read | TypeScript, tsc, node:test |
 | `nutrition/` | `@pita/nutrition-claw` (GitHub Packages) | meals, macros, food library with local semantic search (offline ONNX embeddings) | TypeScript, **bun build**, node:test (storage) |
 
+`workout/` stays here for standalone use. lifekit-stack, the reference deployment, no longer uses `workout-claw`: it records workouts in [wger](https://github.com/wger-project/wger).
+
 **Architecture: CLI + SKILL.md, no daemon.** Each tool is a deterministic CLI (plain-JSON storage under `~/.workout-claw/`, `~/.nutrition-claw/`, `~/.life/state/`; YAML output built for agent parsing; no network) plus a `SKILL.md` telling any agent when/how to invoke it and how to verify writes (log → read back → only then confirm). Skills publish to ClawHub, binaries to npm. There is no root `package.json` — each package is independent; work inside the package you're changing.
 
 ## Commands
