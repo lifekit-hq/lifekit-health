@@ -8,6 +8,8 @@ The lifekit **health module**: local-first CLI tools + agent skills for workout,
 | [`nutrition/`](nutrition/) | `@pita/nutrition-claw` | meals, macros, food library with local semantic search (offline ONNX embeddings) | TypeScript |
 | [`life-state/`](life-state/) | `life-state` | daily mood/energy/soreness/sleep capture with merge semantics | TypeScript |
 
+`workout/` stays here for standalone use. lifekit-stack, the reference deployment, no longer uses `workout-claw`: it records workouts in [wger](https://github.com/wger-project/wger).
+
 ## Architecture: CLI + SKILL.md, no daemon
 
 Each tool is two layers:

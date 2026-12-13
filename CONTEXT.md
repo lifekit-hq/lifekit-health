@@ -4,7 +4,7 @@ The lifekit health module: three local-first CLI tools (workout-claw, nutrition-
 ## Language
 
 **Health module**:
-The monorepo of the three tools (`workout/`, `nutrition/`, `life-state/`) consolidated from earlier standalone repos.
+The monorepo of the three tools (`workout/`, `nutrition/`, `life-state/`) consolidated from earlier standalone repos. `workout/` stays here for standalone use. lifekit-stack, the reference deployment, no longer uses `workout-claw`: it records workouts in [wger](https://github.com/wger-project/wger).
 
 **CLI**:
 The deterministic command-line half of each tool (`workout-claw`, `nutrition-claw`, `life-state`): plain-JSON local storage and YAML output built for agent parsing, with no network and no daemon.
